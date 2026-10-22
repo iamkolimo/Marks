@@ -478,6 +478,19 @@
   margin-right: auto;
 }
 
+/* Centered sub-heading spanning a full-width section (Starters &
+   Social / Gyoza & Tempura), so it sits over the two-column list. */
+.cat-full > .cat-sub--center {
+  max-width: none;
+  justify-content: center;
+  margin-top: 2.25rem;
+  margin-bottom: 1rem;
+}
+
+.cat-full > .cat-sub--center:first-of-type {
+  margin-top: 1rem;
+}
+
 /* ---------- Inline markers ---------- */
 .d-tag {
   display: inline-block;
