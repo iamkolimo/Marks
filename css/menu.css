@@ -890,3 +890,19 @@
     padding: 0.05rem 0.28rem;
   }
 }
+
+/* Allergen key under the Food / Drinks tabs; letters match the
+   gold d-tags shown beside each dish name. */
+.menu-key {
+  margin: 0 auto 1.5rem;
+  padding: 0 1rem;
+  text-align: center;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.menu-key span {
+  color: var(--gold-deep);
+}
